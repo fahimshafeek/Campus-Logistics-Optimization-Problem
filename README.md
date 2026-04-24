@@ -223,6 +223,6 @@ Open this file in a browser to view the interactive distribution network.
 
 ## Author
 
-**Athira Adiparambil Anil**
+**Fahim Shafeek**
 Computer Science Engineering Student
-Specializing in Machine Learning and Optimization
+Pursuing a Minor in Computational Mathematics
